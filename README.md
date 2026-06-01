@@ -14,9 +14,11 @@
 - **Корутины** — постраничный вывод студентов от худших к лучшим
 - **Обработка ошибок** — исключения, проверка ввода, защита от некорректных действий
 
+## Установка и запуск
 
-## Сборка и запуск
-
+```bash
+git clone https://github.com/ymariya0187/cpp_proj_2026_Yakovleva.git
+cd cpp_proj_2026_Yakovleva
 mkdir build && cd build
 cmake ..
 make
