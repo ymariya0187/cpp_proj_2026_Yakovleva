@@ -1,0 +1,8 @@
+build/
+*.o
+*.tar.gz
+*.log
+*.txt
+.DS_Store
+.vscode/
+*.swp
