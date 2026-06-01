@@ -16,7 +16,6 @@
 
 ## Установка и запуск
 
-```bash
 git clone https://github.com/ymariya0187/cpp_proj_2026_Yakovleva.git
 cd cpp_proj_2026_Yakovleva
 mkdir build && cd build
